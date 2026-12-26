@@ -1,0 +1,6 @@
+{
+  "name": "Jaya Vijaya — Ladies Designer Blouses & Gents Designer Suits",
+  "description": "Custom fashion boutique in Eluru offering bespoke Ladies Designer Blouses (bridal, maggam, aari, boat neck, puff sleeve) and Gents Designer Suits (sherwani, kurta pajama, Jodhpuri, Pathani, Nehru jacket, Indo-western).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
